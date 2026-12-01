@@ -12,9 +12,6 @@ on:
       MCT_VERSION:
         description: "Version of MCT"
         required: true
-      TPC_VERSION:
-        description: "version of edge-mdt-tpc"
-        required: true
 
 jobs:
   build_and_run_pytorch:
@@ -33,8 +30,7 @@ jobs:
         run: |
           EDGE_MDT_VERSION=${{ github.event.inputs.EDGE_MDT_VERSION }} \
           IMX500_CONVERTER_VERSION=${{ github.event.inputs.IMX500_CONVERTER_VERSION }} \
-          MCT_VERSION=${{ github.event.inputs.MCT_VERSION }} \
-          TPC_VERSION=${{ github.event.inputs.TPC_VERSION }} ./build.sh
+          MCT_VERSION=${{ github.event.inputs.MCT_VERSION }} ./build.sh
 
       - name: Install WHL file
         run: |
@@ -60,8 +56,7 @@ jobs:
         run: |
           EDGE_MDT_VERSION=${{ github.event.inputs.EDGE_MDT_VERSION }} \
           IMX500_CONVERTER_VERSION=${{ github.event.inputs.IMX500_CONVERTER_VERSION }} \
-          MCT_VERSION=${{ github.event.inputs.MCT_VERSION }} \
-          TPC_VERSION=${{ github.event.inputs.TPC_VERSION }} ./build.sh
+          MCT_VERSION=${{ github.event.inputs.MCT_VERSION }} ./build.sh
 
       - name: Install WHL file
         run: |

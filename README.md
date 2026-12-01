@@ -36,13 +36,6 @@ Edge-MDT contains the following packages:
   that is the output of MCT (.onnx or .keras formats) into a binary file
   that can be loaded onto the IMX500 device, and executed in real time.
 
-- [TPC](https://github.com/SonySemiconductorSolutions/aitrios-edge-mdt-tpc)
-  (Target Platform Capabilities) – An open-source package that contains
-  descriptions for the various attributes (capabilities) of the target
-  device’s hardware and software. MCT uses the relevant device
-  description during the optimization process, so that the output model
-  will be the best fit for the specific target device.
-
 Edge-MDT offers a streamlined installation process through its single
 installer package. With just one command, you’ll get all necessary
 components installed, and Edge-MDT automatically manages version

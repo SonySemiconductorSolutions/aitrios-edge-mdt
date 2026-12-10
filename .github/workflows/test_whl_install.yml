@@ -15,7 +15,8 @@ on:
 
 jobs:
   build_and_run_pytorch:
-    runs-on: ubuntu-latest
+    # ONNX Runtime 1.15/1.16 failed to load on Ubuntu 26.04, so we use Ubuntu 24.04 instead.
+    runs-on: ubuntu-24.04
 
     steps:
       - name: Checkout code
@@ -41,7 +42,8 @@ jobs:
           imxconv-pt -v
 
   build_and_run_tensorflow:
-    runs-on: ubuntu-latest
+    # ONNX Runtime 1.15/1.16 failed to load on Ubuntu 26.04, so we use Ubuntu 24.04 instead.
+    runs-on: ubuntu-24.04
 
     steps:
       - name: Checkout code
